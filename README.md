@@ -1,8 +1,10 @@
+#Faniel's library project (In python)
 A desktop library-management system in Python (Tkinter GUI, CSV storage).
 Case study: a German public lending library - 28-day loans, fines in
 euros (0,25 € per day, capped at 15,00 € per loan), dates shown as
 `dd.mm.yyyy`, German demo catalogue and members.
-
+#Purpose. 
+The program keeps a catalogue and a member register. It lends and receives books under fixed rules (at most five loans per member, no lending to members with overdue books, no lending of unavailable or archived books). It calculates fines, rejects invalid data with clear messages and produces reports. A second aim is to apply core Python concepts well.
 ## Requirements
  Python 3.9+ with Tkinter (Windows/macOS: included; Linux:
   `sudo apt install python3-tk`). No third-party packages.

@@ -1,0 +1,17 @@
+book_id,title,author,isbn,genre,total_copies,available_copies,status
+B001,Die Verwandlung,Franz Kafka,9783150099001,Klassiker,3,2,active
+B002,Faust I,Johann Wolfgang von Goethe,9783150000014,Klassiker,3,3,active
+B003,Siddhartha,Hermann Hesse,9783518515150,Klassiker,2,2,active
+B004,Der Steppenwolf,Hermann Hesse,9783518515167,Klassiker,2,2,active
+B005,Effi Briest,Theodor Fontane,9783150002001,Klassiker,1,1,active
+B006,Momo,Michael Ende,9783522753227,Kinderbuch,3,2,active
+B007,Das Parfum,Patrick Süskind,9783257228007,Roman,2,2,active
+B008,Im Westen nichts Neues,Erich Maria Remarque,9783462004007,Roman,2,2,active
+B009,Die Vermessung der Welt,Daniel Kehlmann,9783499951046,Roman,2,2,active
+B010,Der Vorleser,Bernhard Schlink,9783257230000,Roman,2,2,active
+B011,Tschick,Wolfgang Herrndorf,9783499991004,Roman,3,2,active
+B012,Clean Code,Robert C. Martin,9780132350884,Informatik,2,2,active
+B013,Algorithmen und Datenstrukturen,"Ottmann, Widmayer",9783642628009,Informatik,1,1,active
+B014,Kurze Antworten auf große Fragen,Stephen Hawking,9783608988000,Sachbuch,2,1,active
+B015,Eine kurze Geschichte der Menschheit,Yuval Noah Harari,9783421283009,Sachbuch,2,1,active
+B016,Die Blechtrommel,Günter Grass,9783423120005,Roman,1,1,archived

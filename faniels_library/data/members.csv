@@ -1,0 +1,9 @@
+member_id,name,email,phone,joined_on,status
+M001,Lena Müller,lena.mueller@example.de,+49 30 1234567,2026-05-09,active
+M002,Jonas Schneider,jonas.schneider@example.de,+49 89 2345678,2026-05-09,active
+M003,Sophie Wagner,sophie.wagner@example.de,+49 40 3456789,2026-05-09,active
+M004,Maximilian Fischer,max.fischer@example.de,+49 221 4567890,2026-05-09,active
+M005,Hannah Becker,hannah.becker@example.de,+49 69 5678901,2026-05-09,active
+M006,Felix Hoffmann,felix.hoffmann@example.de,+49 711 6789012,2026-05-09,active
+M007,Mia Schäfer,mia.schaefer@example.de,+49 351 7890123,2026-05-09,active
+M008,Paul Koch,paul.koch@example.de,+49 341 8901234,2026-05-09,archived
